@@ -16,7 +16,7 @@ simultaneamente, aceitando apenas a resposta mais rápida. (com timeput de 1s)
 git clone https://github.com/4u6u5t0/fullcycle-goexpert-desafio2-multithreading.git
 cd fullcycle-goexpert-desafio2-multithreading
 
-./build
+./build.sh
 ```
 
 
